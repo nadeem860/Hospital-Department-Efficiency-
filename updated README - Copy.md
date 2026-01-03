@@ -82,7 +82,7 @@
  This project involved designing and developing a functional Power BI analytics solution using the core concepts covered during the course. It focused on understanding healthcare business requirements, building a structured data model, and implementing key analytical features such as KPIs, interactive dashboards, and scenario-based insights for effective decision-making.
 </p>
 <p>
-  <a href="https://github.com/sure-trust/MOHAMMED-NADEEM-SHAIKH-g20-sql-and-powebi/blob/d437c3a4060feb06008e0fefe0274b60b1c98525/Final%20capstone%20project/suretrust.pbix"  target="_blank"><strong>→ View Full Project Report</strong></a>
+  <a href="https://github.com/nadeem860/Hospital-Department-Efficiency-/blob/main/SURE%20Trust%20project%20document.docx"  target="_blank"><strong>→ View Full Project Report</strong></a>
 </p>
 
 <hr style="height:1px; border-top:1px solid #ccc; width:80%;" />
